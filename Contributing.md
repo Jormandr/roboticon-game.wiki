@@ -14,4 +14,4 @@
 * All commits to master branch should pass tests
 * Automerges must also be checked and tested before pushing
 * Force push only as a last-resort when it's clear that it won't break anything
-* Allow Eclipse to auto-format all files (Press CTRL-Shift-F before saving"
+* Allow Eclipse to auto-format all files (Press CTRL-Shift-F before saving)
