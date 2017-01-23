@@ -1,5 +1,3 @@
-# Set up
-
 * Install Eclipse - the recommended version is 'Neon'
 * Clone the repository
 * Choose 'File -> Import -> Grade -> Grade Project'
